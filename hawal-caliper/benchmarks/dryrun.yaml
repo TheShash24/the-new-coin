@@ -1,0 +1,29 @@
+---
+# Dry run: same worker count as the full config (wallet names depend on it),
+# but only 2 pairs per worker -- set PAIRS_PER_WORKER=2 in the environment --
+# and a single short Transfer round to prove the plumbing end to end.
+test:
+  name: hawal-digital-dryrun
+  description: Smoke test of setup + transfer before the full benchmark
+  workers:
+    number: 4
+  rounds:
+    - label: setup
+      description: Register wallets and mint starting balances
+      txNumber: 4
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1
+      workload:
+        module: workload/setup.js
+
+    - label: transfer-smoke
+      description: Transfer, 5 TPS, 20 transactions
+      txNumber: 20
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 5
+      workload:
+        module: workload/transfer.js

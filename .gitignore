@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------
+# Thesis material lives in a SEPARATE PRIVATE repository.
+# "New Project(1)/" holds the unsubmitted bachelor's thesis (LaTeX
+# + PDF) and THESIS-AUDIT.md. This repository is public, so the
+# thesis must never be committed here.
+# ---------------------------------------------------------------
+New Project(1)/
+
+# Node dependencies - reinstall with: npm install
+node_modules/
+npm-debug.log*
+
+# LaTeX build artefacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex
+*.toc
+*.lof
+*.lot
+*.out
+*.blg
+
+# Local scratch
+.DS_Store

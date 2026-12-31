@@ -1,0 +1,169 @@
+---
+# Hawal Digital -- full benchmark, rates calibrated to measured capacity.
+#
+# The originally planned ladder (10/25/50/100 TPS writes) was replaced after a
+# calibration run measured actual capacity on this host:
+#
+#   write (Transfer,   fixed-load backlog 16) -> 3.7 TPS,  avg latency 2.87 s
+#   read  (GetBalance, fixed-load backlog 16) -> 141.6 TPS, avg latency 0.04 s
+#
+# Every rung of the original write ladder sat past saturation, so it could not
+# locate the knee. The write rungs below bracket 3.7 TPS at roughly
+# 54/81/108/135/189/270 % of measured capacity; 10 TPS is retained as the
+# deep-saturation point and as a tie-back to the original plan. Read capacity
+# was not reached at 141.6 TPS (zero failures, throughput tracking send rate),
+# so the read rungs probe above it.
+#
+# The worker count MUST stay 4 in every round: wallet names are a function of
+# (workerIndex, pairIndex) and setup provisions for exactly `number` workers.
+#
+# PAIRS_PER_WORKER=150 keeps the wallet revisit period far longer than commit
+# latency at every rate here (worst case, 10 TPS: 150 pairs / 2.5 TPS per
+# worker = 60 s revisit vs ~3 s latency), so MVCC self-collision is not a
+# factor in these results.
+test:
+  name: hawal-digital
+  description: >
+    Write (Transfer) and read (GetBalance) throughput and latency for the
+    diaspora chaincode on the 3-org fabric test-network, measured at the peer
+    via the Fabric Gateway, with rates calibrated to measured host capacity.
+  workers:
+    number: 4
+  rounds:
+    # Provisioning. Idempotent: wallets already on the ledger are detected via
+    # a paginated role query and skipped, so this is fast on a re-run.
+    - label: setup
+      description: Register wallets and mint starting balances
+      txNumber: 4
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1
+      workload:
+        module: workload/setup.js
+
+    # Absorbs first-transaction contention. The calibration run lost exactly 4
+    # transactions to simultaneous EndorseError ABORTED at the start of its
+    # first write round, with no peer-side error -- gateway endorsement
+    # deadline while the host was still digesting the mint phase. Discarded.
+    - label: warmup
+      description: Warm-up, not a measured result
+      txNumber: 20
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 2
+      workload:
+        module: workload/transfer.js
+
+    # ---- write ladder, bracketing 3.7 TPS measured capacity --------------
+    - label: transfer-2tps
+      description: Transfer, 2 TPS (~54% of capacity)
+      txNumber: 120
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 2
+      workload:
+        module: workload/transfer.js
+
+    - label: transfer-3tps
+      description: Transfer, 3 TPS (~81% of capacity)
+      txNumber: 120
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 3
+      workload:
+        module: workload/transfer.js
+
+    - label: transfer-4tps
+      description: Transfer, 4 TPS (~108% of capacity)
+      txNumber: 120
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 4
+      workload:
+        module: workload/transfer.js
+
+    - label: transfer-5tps
+      description: Transfer, 5 TPS (~135% of capacity)
+      txNumber: 120
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 5
+      workload:
+        module: workload/transfer.js
+
+    - label: transfer-7tps
+      description: Transfer, 7 TPS (~189% of capacity)
+      txNumber: 120
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 7
+      workload:
+        module: workload/transfer.js
+
+    - label: transfer-10tps
+      description: Transfer, 10 TPS (~270% of capacity; original plan's lowest rung)
+      txNumber: 120
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 10
+      workload:
+        module: workload/transfer.js
+
+    # ---- read ladder, probing above 141.6 TPS ---------------------------
+    - label: read-50tps
+      description: GetBalance, 50 TPS
+      txNumber: 600
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 50
+      workload:
+        module: workload/read.js
+
+    - label: read-100tps
+      description: GetBalance, 100 TPS
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      workload:
+        module: workload/read.js
+
+    - label: read-150tps
+      description: GetBalance, 150 TPS
+      txNumber: 1200
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 150
+      workload:
+        module: workload/read.js
+
+    - label: read-250tps
+      description: GetBalance, 250 TPS
+      txNumber: 1500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 250
+      workload:
+        module: workload/read.js
+
+    - label: read-300tps
+      description: GetBalance, 300 TPS (original plan's top rung)
+      txNumber: 1500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 300
+      workload:
+        module: workload/read.js

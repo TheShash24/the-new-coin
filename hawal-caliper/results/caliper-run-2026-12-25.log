@@ -1,0 +1,1340 @@
+2026.12.25-18:00:43.076[32m info [39m [caliper] [cli-launch-manager] 	Set workspace path: /home/mohamed-sharawi/hawal-caliper
+2026.12.25-18:00:43.080[32m info [39m [caliper] [cli-launch-manager] 	Set benchmark configuration path: /home/mohamed-sharawi/hawal-caliper/benchmarks/config.yaml
+2026.12.25-18:00:43.081[32m info [39m [caliper] [cli-launch-manager] 	Set network configuration path: /home/mohamed-sharawi/hawal-caliper/networks/network.yaml
+2026.12.25-18:00:43.081[32m info [39m [caliper] [cli-launch-manager] 	Set SUT type: fabric
+2026.12.25-18:00:43.102[32m info [39m [caliper] [benchmark-validator] 	No observer specified, will default to `none`
+2026.12.25-18:00:43.103[32m info [39m [caliper] [caliper-engine] 	Starting benchmark flow
+2026.12.25-18:00:43.103[32m info [39m [caliper] [caliper-engine] 	Skipping start commands due to benchmark flow conditioning
+2026.12.25-18:00:43.104[32m info [39m [caliper] [caliper-engine] 	Skipping initialization phase due to benchmark flow conditioning
+2026.12.25-18:00:43.105[32m info [39m [caliper] [caliper-engine] 	Skipping install smart contract phase due to benchmark flow conditioning
+2026.12.25-18:00:44.414[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.5.0
+2026.12.25-18:00:44.446[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as Admin for organization Org1MSP
+2026.12.25-18:00:44.448[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as _Org2MSP_Admin for organization Org2MSP
+2026.12.25-18:00:44.453[32m info [39m [caliper] [monitor.js] 	No resource monitors specified
+2026.12.25-18:00:44.456[32m info [39m [caliper] [default-observer] 	Observer interval set to 5000 milliseconds
+2026.12.25-18:00:44.464[32m info [39m [caliper] [round-orchestrator] 	Preparing worker connections
+2026.12.25-18:00:44.465[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 1 of 4
+2026.12.25-18:00:44.475[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 2 of 4
+2026.12.25-18:00:44.479[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 3 of 4
+2026.12.25-18:00:44.486[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 4 of 4
+2026.12.25-18:00:44.493[32m info [39m [caliper] [worker-orchestrator] 	Messenger not configured, entering configure phase...
+2026.12.25-18:00:44.497[32m info [39m [caliper] [worker-orchestrator] 	No existing workers detected, entering worker launch phase...
+2026.12.25-18:00:44.501[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 4 workers to be connected...
+2026.12.25-18:00:46.287[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/mohamed-sharawi/hawal-caliper
+2026.12.25-18:00:46.293[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/mohamed-sharawi/hawal-caliper/benchmarks/config.yaml
+2026.12.25-18:00:46.294[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/mohamed-sharawi/hawal-caliper/networks/network.yaml
+2026.12.25-18:00:46.295[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.25-18:00:46.350[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/mohamed-sharawi/hawal-caliper
+2026.12.25-18:00:46.356[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/mohamed-sharawi/hawal-caliper/benchmarks/config.yaml
+2026.12.25-18:00:46.357[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/mohamed-sharawi/hawal-caliper/networks/network.yaml
+2026.12.25-18:00:46.358[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.25-18:00:46.894[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/mohamed-sharawi/hawal-caliper
+2026.12.25-18:00:46.903[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/mohamed-sharawi/hawal-caliper/benchmarks/config.yaml
+2026.12.25-18:00:46.906[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/mohamed-sharawi/hawal-caliper/networks/network.yaml
+2026.12.25-18:00:46.907[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.25-18:00:47.519[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/mohamed-sharawi/hawal-caliper
+2026.12.25-18:00:47.531[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/mohamed-sharawi/hawal-caliper/benchmarks/config.yaml
+2026.12.25-18:00:47.532[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/mohamed-sharawi/hawal-caliper/networks/network.yaml
+2026.12.25-18:00:47.535[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.25-18:00:47.635[32m info [39m [caliper] [worker-orchestrator] 	4 workers connected, progressing to worker assignment phase.
+2026.12.25-18:00:47.636[32m info [39m [caliper] [worker-orchestrator] 	Workers currently unassigned, awaiting index assignment...
+2026.12.25-18:00:47.640[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 4 workers to be assigned...
+2026.12.25-18:00:47.909[32m info [39m [caliper] [worker-orchestrator] 	4 workers assigned, progressing to worker initialization phase.
+2026.12.25-18:00:47.909[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 4 workers to be ready...
+2026.12.25-18:00:47.912[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#0...
+2026.12.25-18:00:47.912[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#1...
+2026.12.25-18:00:47.912[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#2...
+2026.12.25-18:00:47.913[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#3...
+2026.12.25-18:00:50.135[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.5.0
+2026.12.25-18:00:50.175[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as Admin for organization Org1MSP
+2026.12.25-18:00:50.197[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as _Org2MSP_Admin for organization Org2MSP
+2026.12.25-18:00:50.224[32m info [39m [caliper] [worker-message-handler] 	Worker#2 initialized
+2026.12.25-18:00:50.309[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.5.0
+2026.12.25-18:00:50.332[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as Admin for organization Org1MSP
+2026.12.25-18:00:50.338[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as _Org2MSP_Admin for organization Org2MSP
+2026.12.25-18:00:50.350[32m info [39m [caliper] [worker-message-handler] 	Worker#1 initialized
+2026.12.25-18:00:50.380[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.5.0
+2026.12.25-18:00:50.422[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as Admin for organization Org1MSP
+2026.12.25-18:00:50.432[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.5.0
+2026.12.25-18:00:50.446[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as _Org2MSP_Admin for organization Org2MSP
+2026.12.25-18:00:50.456[32m info [39m [caliper] [worker-message-handler] 	Worker#3 initialized
+2026.12.25-18:00:50.476[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as Admin for organization Org1MSP
+2026.12.25-18:00:50.488[32m info [39m [caliper] [IdentityManager] 	Adding Admin (admin=false) as _Org2MSP_Admin for organization Org2MSP
+2026.12.25-18:00:50.495[32m info [39m [caliper] [worker-message-handler] 	Worker#0 initialized
+2026.12.25-18:00:50.496[32m info [39m [caliper] [worker-orchestrator] 	4 workers ready, progressing to test preparation phase.
+2026.12.25-18:00:50.496[32m info [39m [caliper] [round-orchestrator] 	Started round 1 (setup)
+2026.12.25-18:00:50.498[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#0
+2026.12.25-18:00:50.501[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#0
+2026.12.25-18:00:50.505[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#0
+2026.12.25-18:00:50.506[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#0
+2026.12.25-18:00:50.662[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:00:50.677[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:00:50.677[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is starting...
+[setup] target: 4 workers x 150 pairs = 600 senders + 600 recipients
+2026.12.25-18:00:50.681[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:00:50.686[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:00:50.695[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:00:50.696[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 0 is starting...
+2026.12.25-18:00:50.699[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:00:50.699[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:00:50.700[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:00:50.700[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:00:50.700[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is starting...
+2026.12.25-18:00:50.702[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:00:50.702[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 0 is completed
+2026.12.25-18:00:50.703[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#0
+2026.12.25-18:00:50.705[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:00:50.706[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:00:50.706[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:00:50.707[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:00:50.708[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is completed
+2026.12.25-18:00:50.708[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#0
+2026.12.25-18:00:50.741[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:00:50.752[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:00:50.753[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 0 is starting...
+2026.12.25-18:00:50.756[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:00:50.756[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:00:50.756[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:00:50.757[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:00:50.758[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 0 is completed
+2026.12.25-18:00:50.758[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#0
+[setup] already present: 600/600 senders, 600/600 recipients; 4 registered but underfunded -> will mint
+[setup] all wallets already registered, skipping registration
+[setup] minting into 4 senders, serially (expect roughly 1 min)
+[setup] minted 4/4
+[setup] provisioning complete
+2026.12.25-18:01:07.078[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:07.078[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:07.078[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:07.080[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:07.080[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is completed
+2026.12.25-18:01:07.080[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#0
+2026.12.25-18:01:07.081[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:01:07.082[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:01:07.086[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#0
+2026.12.25-18:01:07.087[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#0
+2026.12.25-18:01:07.089[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#0
+2026.12.25-18:01:07.090[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#0
+2026.12.25-18:01:07.097[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:07.099[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:07.102[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:07.103[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:07.107[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:07.108[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:07.112[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:01:07.112[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:07.113[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:01:07.113[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:07.119[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:01:07.119[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:01:08.241[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:08.241[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:08.241[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:08.242[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:08.242[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#0
+2026.12.25-18:01:08.272[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:08.272[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:08.273[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:08.273[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:08.273[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#0
+2026.12.25-18:01:08.278[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:08.278[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:08.278[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:08.279[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:08.279[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:08.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:08.280[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#0
+2026.12.25-18:01:08.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:08.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:08.281[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#0
+2026.12.25-18:01:13.309[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:01:13.311[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:01:13.318[32m info [39m [caliper] [report-builder] 	
++-------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name  | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|-------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| setup | 4    | 0    | 285.7           | 0.13            | 0.05            | 0.10            | 28.8             |
++-------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:01:13.319[32m info [39m [caliper] [round-orchestrator] 	Finished round 1 (setup) in 0.166 seconds
+2026.12.25-18:01:13.320[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:01:13.320[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:01:18.325[32m info [39m [caliper] [round-orchestrator] 	Started round 2 (warmup)
+2026.12.25-18:01:18.326[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#1
+2026.12.25-18:01:18.329[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#1
+2026.12.25-18:01:18.329[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#1
+2026.12.25-18:01:18.330[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#1
+2026.12.25-18:01:18.338[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.340[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.341[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.350[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.350[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.351[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 1 is starting...
+2026.12.25-18:01:18.351[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is starting...
+2026.12.25-18:01:18.352[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.352[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:18.352[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:18.352[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.352[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is starting...
+2026.12.25-18:01:18.353[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:18.353[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 1 is starting...
+2026.12.25-18:01:18.353[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:18.353[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:18.353[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:18.353[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:18.354[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 1 is completed
+2026.12.25-18:01:18.354[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#1
+2026.12.25-18:01:18.354[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:18.354[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:18.354[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:18.354[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is completed
+2026.12.25-18:01:18.354[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:18.355[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:18.355[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#1
+2026.12.25-18:01:18.355[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:18.355[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:18.355[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:18.355[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:18.355[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is completed
+2026.12.25-18:01:18.356[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#1
+2026.12.25-18:01:18.356[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 1 is completed
+2026.12.25-18:01:18.356[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#1
+2026.12.25-18:01:18.358[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:01:18.358[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:01:18.359[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#1
+2026.12.25-18:01:18.360[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#1
+2026.12.25-18:01:18.362[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#1
+2026.12.25-18:01:18.366[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#1
+2026.12.25-18:01:18.368[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.368[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.372[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.375[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:18.376[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.377[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:01:18.381[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.382[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:01:18.381[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.384[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:18.385[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:01:18.385[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:01:23.360[32m info [39m [caliper] [default-observer] 	[warmup Round 1 Transaction Info] - Submitted: 10 Succ: 8 Fail:0 Unfinished:2
+2026.12.25-18:01:28.361[32m info [39m [caliper] [default-observer] 	[warmup Round 1 Transaction Info] - Submitted: 20 Succ: 16 Fail:0 Unfinished:4
+2026.12.25-18:01:30.510[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:30.511[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:30.511[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:30.511[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:30.512[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:30.512[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:30.512[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:30.513[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#1
+2026.12.25-18:01:30.513[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:30.514[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#1
+2026.12.25-18:01:30.520[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:30.520[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:30.521[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:30.521[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:30.521[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:30.521[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:30.521[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:30.522[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#1
+2026.12.25-18:01:30.522[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:30.522[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#1
+2026.12.25-18:01:35.528[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:01:35.528[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:01:35.529[32m info [39m [caliper] [report-builder] 	
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name   | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|--------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| warmup | 20   | 0    | 2.5             | 3.24            | 1.17            | 2.39            | 1.8              |
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:01:35.530[32m info [39m [caliper] [round-orchestrator] 	Finished round 2 (warmup) in 11.142 seconds
+2026.12.25-18:01:35.530[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:01:35.530[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:01:40.535[32m info [39m [caliper] [round-orchestrator] 	Started round 3 (transfer-2tps)
+2026.12.25-18:01:40.537[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#2
+2026.12.25-18:01:40.538[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#2
+2026.12.25-18:01:40.539[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#2
+2026.12.25-18:01:40.541[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#2
+2026.12.25-18:01:40.548[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.550[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.553[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.553[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.557[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.558[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 2 is starting...
+2026.12.25-18:01:40.559[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.560[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 2 is starting...
+2026.12.25-18:01:40.561[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:40.562[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:40.562[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:40.562[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:40.562[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 2 is completed
+2026.12.25-18:01:40.563[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#2
+2026.12.25-18:01:40.563[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:40.563[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.563[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:40.563[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:40.563[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.563[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:40.564[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 2 is completed
+2026.12.25-18:01:40.564[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 2 is starting...
+2026.12.25-18:01:40.564[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#2
+2026.12.25-18:01:40.564[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 2 is starting...
+2026.12.25-18:01:40.566[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:40.566[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:40.566[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:01:40.566[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:40.566[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:01:40.567[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:01:40.567[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:40.567[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:01:40.567[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 2 is completed
+2026.12.25-18:01:40.567[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#2
+2026.12.25-18:01:40.567[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 2 is completed
+2026.12.25-18:01:40.568[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#2
+2026.12.25-18:01:40.569[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:01:40.569[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:01:40.570[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#2
+2026.12.25-18:01:40.571[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#2
+2026.12.25-18:01:40.573[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#2
+2026.12.25-18:01:40.575[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#2
+2026.12.25-18:01:40.580[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.580[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.583[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.585[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:01:40.589[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.590[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.591[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:01:40.591[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:01:40.593[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.594[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:01:40.595[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:01:40.596[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:01:45.572[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 11 Succ: 8 Fail:0 Unfinished:3
+2026.12.25-18:01:50.573[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 20 Succ: 13 Fail:0 Unfinished:7
+2026.12.25-18:01:55.574[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 32 Succ: 28 Fail:0 Unfinished:4
+2026.12.25-18:02:00.576[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 40 Succ: 35 Fail:0 Unfinished:5
+2026.12.25-18:02:05.578[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 52 Succ: 48 Fail:0 Unfinished:4
+2026.12.25-18:02:10.578[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 60 Succ: 56 Fail:0 Unfinished:4
+2026.12.25-18:02:15.579[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 72 Succ: 64 Fail:0 Unfinished:8
+2026.12.25-18:02:20.580[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 80 Succ: 75 Fail:0 Unfinished:5
+2026.12.25-18:02:25.581[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 92 Succ: 84 Fail:0 Unfinished:8
+2026.12.25-18:02:30.582[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 100 Succ: 95 Fail:0 Unfinished:5
+2026.12.25-18:02:35.583[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 112 Succ: 105 Fail:0 Unfinished:7
+2026.12.25-18:02:40.584[32m info [39m [caliper] [default-observer] 	[transfer-2tps Round 2 Transaction Info] - Submitted: 120 Succ: 114 Fail:0 Unfinished:6
+2026.12.25-18:02:42.815[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:42.815[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:42.816[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:42.816[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:42.816[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#2
+2026.12.25-18:02:42.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:42.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:42.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:42.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:42.822[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#2
+2026.12.25-18:02:42.823[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:42.823[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:42.824[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:42.824[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:42.824[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:42.824[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:42.824[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:42.824[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#2
+2026.12.25-18:02:42.824[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:42.825[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#2
+2026.12.25-18:02:47.830[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:02:47.831[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:02:47.833[32m info [39m [caliper] [report-builder] 	
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name          | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-2tps | 120  | 0    | 2.1             | 3.24            | 1.06            | 2.18            | 2.0              |
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:02:47.834[32m info [39m [caliper] [round-orchestrator] 	Finished round 3 (transfer-2tps) in 61.232 seconds
+2026.12.25-18:02:47.834[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:02:47.834[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:02:52.839[32m info [39m [caliper] [round-orchestrator] 	Started round 4 (transfer-3tps)
+2026.12.25-18:02:52.840[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#3
+2026.12.25-18:02:52.841[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#3
+2026.12.25-18:02:52.843[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#3
+2026.12.25-18:02:52.843[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#3
+2026.12.25-18:02:52.851[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.852[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.852[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.859[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.860[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 3 is starting...
+2026.12.25-18:02:52.860[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.860[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.860[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 3 is starting...
+2026.12.25-18:02:52.861[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 3 is starting...
+2026.12.25-18:02:52.861[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:52.861[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:52.862[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:52.862[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:52.863[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 3 is completed
+2026.12.25-18:02:52.863[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.863[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#3
+2026.12.25-18:02:52.864[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:52.864[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:52.864[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:52.864[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:52.865[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:52.865[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 3 is completed
+2026.12.25-18:02:52.865[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:52.865[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#3
+2026.12.25-18:02:52.865[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:52.865[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:52.866[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 3 is completed
+2026.12.25-18:02:52.866[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#3
+2026.12.25-18:02:52.870[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.870[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 3 is starting...
+2026.12.25-18:02:52.871[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:02:52.871[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:02:52.871[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:02:52.871[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:02:52.871[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 3 is completed
+2026.12.25-18:02:52.872[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#3
+2026.12.25-18:02:52.873[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:02:52.873[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:02:52.876[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#3
+2026.12.25-18:02:52.877[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#3
+2026.12.25-18:02:52.878[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#3
+2026.12.25-18:02:52.881[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#3
+2026.12.25-18:02:52.886[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.887[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.887[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.889[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:02:52.893[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.894[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:02:52.894[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.898[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:02:52.904[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.907[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:02:52.913[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:02:52.914[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:02:57.875[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 14 Succ: 8 Fail:0 Unfinished:6
+2026.12.25-18:03:02.876[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 28 Succ: 24 Fail:0 Unfinished:4
+2026.12.25-18:03:07.877[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 44 Succ: 40 Fail:0 Unfinished:4
+2026.12.25-18:03:12.878[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 60 Succ: 48 Fail:0 Unfinished:12
+2026.12.25-18:03:17.879[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 76 Succ: 64 Fail:0 Unfinished:12
+2026.12.25-18:03:22.880[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 88 Succ: 80 Fail:0 Unfinished:8
+2026.12.25-18:03:27.881[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 104 Succ: 96 Fail:0 Unfinished:8
+2026.12.25-18:03:32.883[32m info [39m [caliper] [default-observer] 	[transfer-3tps Round 3 Transaction Info] - Submitted: 120 Succ: 112 Fail:0 Unfinished:8
+2026.12.25-18:03:34.779[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:34.779[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:34.779[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:34.780[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:34.780[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#3
+2026.12.25-18:03:34.782[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:34.782[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:34.783[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:34.783[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:34.783[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#3
+2026.12.25-18:03:34.791[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:34.791[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:34.791[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:34.792[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:34.792[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#3
+2026.12.25-18:03:34.800[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:34.801[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:34.801[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:34.801[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:34.801[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#3
+2026.12.25-18:03:39.805[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:03:39.806[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:03:39.808[32m info [39m [caliper] [report-builder] 	
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name          | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-3tps | 120  | 0    | 3.1             | 4.08            | 1.41            | 2.77            | 2.9              |
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:03:39.808[32m info [39m [caliper] [round-orchestrator] 	Finished round 4 (transfer-3tps) in 40.905 seconds
+2026.12.25-18:03:39.808[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:03:39.808[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:03:44.813[32m info [39m [caliper] [round-orchestrator] 	Started round 5 (transfer-4tps)
+2026.12.25-18:03:44.814[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#4
+2026.12.25-18:03:44.815[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#4
+2026.12.25-18:03:44.816[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#4
+2026.12.25-18:03:44.818[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#4
+2026.12.25-18:03:44.823[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.824[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.825[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.827[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.830[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.831[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 4 is starting...
+2026.12.25-18:03:44.832[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.832[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 4 is starting...
+2026.12.25-18:03:44.832[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:44.832[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:44.833[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:44.833[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.833[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:44.833[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 4 is completed
+2026.12.25-18:03:44.833[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 4 is starting...
+2026.12.25-18:03:44.833[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:44.833[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#4
+2026.12.25-18:03:44.833[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:44.834[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:44.834[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:44.834[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:44.834[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:44.834[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 4 is completed
+2026.12.25-18:03:44.834[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:44.834[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#4
+2026.12.25-18:03:44.834[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.834[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:44.835[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 4 is completed
+2026.12.25-18:03:44.835[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 4 is starting...
+2026.12.25-18:03:44.835[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#4
+2026.12.25-18:03:44.836[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:03:44.837[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:03:44.837[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:03:44.837[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:03:44.837[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 4 is completed
+2026.12.25-18:03:44.837[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#4
+2026.12.25-18:03:44.838[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:03:44.838[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:03:44.839[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#4
+2026.12.25-18:03:44.842[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#4
+2026.12.25-18:03:44.842[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#4
+2026.12.25-18:03:44.844[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#4
+2026.12.25-18:03:44.848[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.852[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.853[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.853[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:03:44.859[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.859[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.860[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.861[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:03:44.861[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:03:44.862[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:03:44.862[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:03:44.864[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:03:49.840[32m info [39m [caliper] [default-observer] 	[transfer-4tps Round 4 Transaction Info] - Submitted: 19 Succ: 10 Fail:0 Unfinished:9
+2026.12.25-18:03:54.841[32m info [39m [caliper] [default-observer] 	[transfer-4tps Round 4 Transaction Info] - Submitted: 40 Succ: 30 Fail:0 Unfinished:10
+2026.12.25-18:03:59.843[32m info [39m [caliper] [default-observer] 	[transfer-4tps Round 4 Transaction Info] - Submitted: 60 Succ: 50 Fail:0 Unfinished:10
+2026.12.25-18:04:04.844[32m info [39m [caliper] [default-observer] 	[transfer-4tps Round 4 Transaction Info] - Submitted: 80 Succ: 65 Fail:0 Unfinished:15
+2026.12.25-18:04:09.845[32m info [39m [caliper] [default-observer] 	[transfer-4tps Round 4 Transaction Info] - Submitted: 100 Succ: 92 Fail:0 Unfinished:8
+2026.12.25-18:04:14.846[32m info [39m [caliper] [default-observer] 	[transfer-4tps Round 4 Transaction Info] - Submitted: 120 Succ: 112 Fail:0 Unfinished:8
+2026.12.25-18:04:17.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:17.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:17.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:17.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:17.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:17.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:17.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:17.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:17.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:17.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:17.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:17.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:17.281[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#4
+2026.12.25-18:04:17.281[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#4
+2026.12.25-18:04:17.282[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#4
+2026.12.25-18:04:17.282[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:17.286[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:17.286[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:17.287[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:17.287[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#4
+2026.12.25-18:04:22.293[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:04:22.294[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:04:22.295[32m info [39m [caliper] [report-builder] 	
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name          | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-4tps | 120  | 0    | 4.1             | 3.42            | 0.99            | 2.23            | 3.8              |
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:04:22.296[32m info [39m [caliper] [round-orchestrator] 	Finished round 5 (transfer-4tps) in 31.419 seconds
+2026.12.25-18:04:22.296[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:04:22.296[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:04:27.301[32m info [39m [caliper] [round-orchestrator] 	Started round 6 (transfer-5tps)
+2026.12.25-18:04:27.303[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#5
+2026.12.25-18:04:27.303[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#5
+2026.12.25-18:04:27.304[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#5
+2026.12.25-18:04:27.307[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#5
+2026.12.25-18:04:27.312[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.314[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.316[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.320[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.321[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.321[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 5 is starting...
+2026.12.25-18:04:27.322[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:27.322[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:27.322[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:27.323[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.323[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:27.323[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 5 is completed
+2026.12.25-18:04:27.323[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 5 is starting...
+2026.12.25-18:04:27.323[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#5
+2026.12.25-18:04:27.324[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:27.324[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.324[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:27.324[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 5 is starting...
+2026.12.25-18:04:27.324[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:27.325[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:27.325[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:27.325[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 5 is completed
+2026.12.25-18:04:27.325[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:27.325[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:27.325[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#5
+2026.12.25-18:04:27.325[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:27.326[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 5 is completed
+2026.12.25-18:04:27.326[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#5
+2026.12.25-18:04:27.332[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.333[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 5 is starting...
+2026.12.25-18:04:27.334[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:27.335[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:27.335[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:27.335[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:27.335[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 5 is completed
+2026.12.25-18:04:27.335[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#5
+2026.12.25-18:04:27.336[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:04:27.336[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:04:27.337[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#5
+2026.12.25-18:04:27.339[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#5
+2026.12.25-18:04:27.340[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#5
+2026.12.25-18:04:27.341[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#5
+2026.12.25-18:04:27.345[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.348[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.349[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.351[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:04:27.353[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.354[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:04:27.355[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.356[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.356[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:04:27.358[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:04:27.359[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:04:27.364[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:04:32.338[32m info [39m [caliper] [default-observer] 	[transfer-5tps Round 5 Transaction Info] - Submitted: 21 Succ: 10 Fail:0 Unfinished:11
+2026.12.25-18:04:37.339[32m info [39m [caliper] [default-observer] 	[transfer-5tps Round 5 Transaction Info] - Submitted: 48 Succ: 40 Fail:0 Unfinished:8
+2026.12.25-18:04:42.340[32m info [39m [caliper] [default-observer] 	[transfer-5tps Round 5 Transaction Info] - Submitted: 72 Succ: 60 Fail:0 Unfinished:12
+2026.12.25-18:04:47.341[32m info [39m [caliper] [default-observer] 	[transfer-5tps Round 5 Transaction Info] - Submitted: 96 Succ: 80 Fail:0 Unfinished:16
+2026.12.25-18:04:52.342[32m info [39m [caliper] [default-observer] 	[transfer-5tps Round 5 Transaction Info] - Submitted: 120 Succ: 120 Fail:0 Unfinished:0
+2026.12.25-18:04:52.669[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:52.670[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:52.670[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:52.670[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:52.670[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#5
+2026.12.25-18:04:52.674[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:52.674[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:52.674[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:52.675[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:52.675[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#5
+2026.12.25-18:04:52.675[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:52.675[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:52.676[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:52.676[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:52.676[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#5
+2026.12.25-18:04:52.677[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:04:52.677[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:04:52.677[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:04:52.678[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:04:52.678[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#5
+2026.12.25-18:04:57.683[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:04:57.684[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:04:57.686[32m info [39m [caliper] [report-builder] 	
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name          | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-5tps | 120  | 0    | 5.2             | 3.08            | 1.04            | 1.96            | 4.9              |
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:04:57.686[32m info [39m [caliper] [round-orchestrator] 	Finished round 6 (transfer-5tps) in 24.321 seconds
+2026.12.25-18:04:57.686[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:04:57.686[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:05:02.691[32m info [39m [caliper] [round-orchestrator] 	Started round 7 (transfer-7tps)
+2026.12.25-18:05:02.692[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#6
+2026.12.25-18:05:02.693[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#6
+2026.12.25-18:05:02.695[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#6
+2026.12.25-18:05:02.695[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#6
+2026.12.25-18:05:02.702[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.703[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.705[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.705[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.711[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.712[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 6 is starting...
+2026.12.25-18:05:02.712[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.712[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 6 is starting...
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:02.714[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 6 is starting...
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:02.714[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 6 is starting...
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:02.714[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:02.715[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:02.715[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 6 is completed
+2026.12.25-18:05:02.715[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#6
+2026.12.25-18:05:02.715[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 6 is completed
+2026.12.25-18:05:02.715[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#6
+2026.12.25-18:05:02.716[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:02.716[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:02.716[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:02.716[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:02.717[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:02.717[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:02.717[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:02.717[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 6 is completed
+2026.12.25-18:05:02.717[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:02.717[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#6
+2026.12.25-18:05:02.717[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 6 is completed
+2026.12.25-18:05:02.717[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#6
+2026.12.25-18:05:02.718[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:05:02.718[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:05:02.719[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#6
+2026.12.25-18:05:02.721[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#6
+2026.12.25-18:05:02.722[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#6
+2026.12.25-18:05:02.724[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#6
+2026.12.25-18:05:02.729[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.731[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.731[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.733[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:02.737[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.739[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:05:02.739[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.740[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.740[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:05:02.741[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:05:02.741[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:02.743[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:05:07.719[32m info [39m [caliper] [default-observer] 	[transfer-7tps Round 6 Transaction Info] - Submitted: 29 Succ: 20 Fail:0 Unfinished:9
+2026.12.25-18:05:12.722[32m info [39m [caliper] [default-observer] 	[transfer-7tps Round 6 Transaction Info] - Submitted: 64 Succ: 50 Fail:0 Unfinished:14
+2026.12.25-18:05:17.725[32m info [39m [caliper] [default-observer] 	[transfer-7tps Round 6 Transaction Info] - Submitted: 100 Succ: 90 Fail:0 Unfinished:10
+2026.12.25-18:05:21.421[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:21.421[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:21.422[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:21.422[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:21.422[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#6
+2026.12.25-18:05:21.438[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:21.438[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:21.438[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:21.438[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:21.438[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#6
+2026.12.25-18:05:21.449[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:21.449[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:21.450[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:21.450[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:21.450[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:21.450[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:21.450[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:21.450[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:21.450[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#6
+2026.12.25-18:05:21.450[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#6
+2026.12.25-18:05:26.456[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:05:26.457[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:05:26.458[32m info [39m [caliper] [report-builder] 	
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name          | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-7tps | 120  | 0    | 7.2             | 2.67            | 1.06            | 1.77            | 6.8              |
++---------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:05:26.459[32m info [39m [caliper] [round-orchestrator] 	Finished round 7 (transfer-7tps) in 17.709 seconds
+2026.12.25-18:05:26.459[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:05:26.459[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:05:31.464[32m info [39m [caliper] [round-orchestrator] 	Started round 8 (transfer-10tps)
+2026.12.25-18:05:31.465[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#7
+2026.12.25-18:05:31.466[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#7
+2026.12.25-18:05:31.467[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#7
+2026.12.25-18:05:31.468[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#7
+2026.12.25-18:05:31.474[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.475[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.476[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.478[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.482[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.483[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 7 is starting...
+2026.12.25-18:05:31.483[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.483[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 7 is starting...
+2026.12.25-18:05:31.484[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:31.484[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.484[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:31.484[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:31.484[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 7 is starting...
+2026.12.25-18:05:31.484[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:31.485[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 7 is completed
+2026.12.25-18:05:31.485[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#7
+2026.12.25-18:05:31.486[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:31.486[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:31.486[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:31.486[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:31.486[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 7 is completed
+2026.12.25-18:05:31.486[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#7
+2026.12.25-18:05:31.488[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.488[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 7 is starting...
+2026.12.25-18:05:31.489[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:31.489[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:31.489[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:31.490[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:31.490[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:31.490[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:31.490[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:31.490[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:31.491[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 7 is completed
+2026.12.25-18:05:31.491[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#7
+2026.12.25-18:05:31.491[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 7 is completed
+2026.12.25-18:05:31.491[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#7
+2026.12.25-18:05:31.492[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:05:31.492[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:05:31.493[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#7
+2026.12.25-18:05:31.493[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#7
+2026.12.25-18:05:31.495[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#7
+2026.12.25-18:05:31.496[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#7
+2026.12.25-18:05:31.501[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.502[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.506[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.509[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.509[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.509[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:31.510[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:05:31.510[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:05:31.513[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.514[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:05:31.525[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:31.526[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:05:36.494[32m info [39m [caliper] [default-observer] 	[transfer-10tps Round 7 Transaction Info] - Submitted: 43 Succ: 20 Fail:0 Unfinished:23
+2026.12.25-18:05:41.495[32m info [39m [caliper] [default-observer] 	[transfer-10tps Round 7 Transaction Info] - Submitted: 92 Succ: 60 Fail:0 Unfinished:32
+2026.12.25-18:05:46.495[32m info [39m [caliper] [default-observer] 	[transfer-10tps Round 7 Transaction Info] - Submitted: 120 Succ: 116 Fail:0 Unfinished:4
+2026.12.25-18:05:47.472[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:47.472[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:47.472[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:47.473[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:47.473[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#7
+2026.12.25-18:05:47.485[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:47.486[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:47.486[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:47.486[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:47.486[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#7
+2026.12.25-18:05:47.494[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:47.494[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:47.495[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:47.495[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:47.495[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#7
+2026.12.25-18:05:47.522[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:47.522[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:47.523[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:47.523[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:47.523[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#7
+2026.12.25-18:05:52.526[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:05:52.527[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:05:52.528[32m info [39m [caliper] [report-builder] 	
++----------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name           | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-10tps | 120  | 0    | 10.3            | 4.11            | 1.11            | 2.74            | 8.0              |
++----------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:05:52.529[32m info [39m [caliper] [round-orchestrator] 	Finished round 8 (transfer-10tps) in 15.012 seconds
+2026.12.25-18:05:52.529[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:05:52.529[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:05:57.534[32m info [39m [caliper] [round-orchestrator] 	Started round 9 (read-50tps)
+2026.12.25-18:05:57.535[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#8
+2026.12.25-18:05:57.537[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#8
+2026.12.25-18:05:57.537[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#8
+2026.12.25-18:05:57.538[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#8
+2026.12.25-18:05:57.546[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.547[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.547[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.548[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.554[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.554[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.555[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 8 is starting...
+2026.12.25-18:05:57.555[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 8 is starting...
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:57.556[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 8 is starting...
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:57.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:57.556[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 8 is starting...
+2026.12.25-18:05:57.557[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 8 is completed
+2026.12.25-18:05:57.557[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:57.557[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:57.557[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#8
+2026.12.25-18:05:57.557[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:57.557[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:57.557[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 8 is completed
+2026.12.25-18:05:57.557[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:57.557[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#8
+2026.12.25-18:05:57.557[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:57.558[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 8 is completed
+2026.12.25-18:05:57.558[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#8
+2026.12.25-18:05:57.558[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:05:57.558[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:05:57.558[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:05:57.559[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:05:57.559[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 8 is completed
+2026.12.25-18:05:57.559[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#8
+2026.12.25-18:05:57.559[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:05:57.561[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:05:57.561[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#8
+2026.12.25-18:05:57.562[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#8
+2026.12.25-18:05:57.564[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#8
+2026.12.25-18:05:57.565[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#8
+2026.12.25-18:05:57.572[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.573[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.573[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.573[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:05:57.580[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.580[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:05:57.580[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.581[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.581[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:05:57.581[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:05:57.582[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:05:57.582[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:06:02.562[32m info [39m [caliper] [default-observer] 	[read-50tps Round 8 Transaction Info] - Submitted: 203 Succ: 200 Fail:0 Unfinished:3
+2026.12.25-18:06:07.563[32m info [39m [caliper] [default-observer] 	[read-50tps Round 8 Transaction Info] - Submitted: 452 Succ: 452 Fail:0 Unfinished:0
+2026.12.25-18:06:10.611[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:10.611[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:10.611[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:10.611[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:10.611[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:10.611[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:10.611[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:10.612[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:10.612[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:10.612[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:10.612[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:10.612[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:10.612[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#8
+2026.12.25-18:06:10.612[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#8
+2026.12.25-18:06:10.612[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#8
+2026.12.25-18:06:10.613[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:10.613[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:10.614[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:10.614[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:10.614[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#8
+2026.12.25-18:06:15.623[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:06:15.623[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:06:15.625[32m info [39m [caliper] [report-builder] 	
++------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name       | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-50tps | 600  | 0    | 50.3            | 0.06            | 0.01            | 0.02            | 50.3             |
++------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:06:15.625[32m info [39m [caliper] [round-orchestrator] 	Finished round 9 (read-50tps) in 12.031 seconds
+2026.12.25-18:06:15.625[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:06:15.625[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:06:20.630[32m info [39m [caliper] [round-orchestrator] 	Started round 10 (read-100tps)
+2026.12.25-18:06:20.631[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#9
+2026.12.25-18:06:20.633[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#9
+2026.12.25-18:06:20.633[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#9
+2026.12.25-18:06:20.634[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#9
+2026.12.25-18:06:20.640[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.641[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.641[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.642[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.647[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.648[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 9 is starting...
+2026.12.25-18:06:20.648[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.648[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 9 is starting...
+2026.12.25-18:06:20.648[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.649[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 9 is starting...
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:20.650[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 9 is starting...
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:20.650[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 9 is completed
+2026.12.25-18:06:20.650[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:20.651[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#9
+2026.12.25-18:06:20.651[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 9 is completed
+2026.12.25-18:06:20.651[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#9
+2026.12.25-18:06:20.651[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:20.651[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:20.651[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:20.651[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:20.652[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 9 is completed
+2026.12.25-18:06:20.652[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#9
+2026.12.25-18:06:20.652[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:20.652[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:20.652[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:20.652[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:20.652[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 9 is completed
+2026.12.25-18:06:20.653[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#9
+2026.12.25-18:06:20.653[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:06:20.653[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:06:20.654[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#9
+2026.12.25-18:06:20.656[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#9
+2026.12.25-18:06:20.656[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#9
+2026.12.25-18:06:20.657[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#9
+2026.12.25-18:06:20.662[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.663[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.665[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.665[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:20.669[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.670[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:06:20.670[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.671[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:06:20.672[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.672[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:20.673[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:06:20.675[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:06:26.177[32m info [39m [caliper] [default-observer] 	[read-100tps Round 9 Transaction Info] - Submitted: 403 Succ: 400 Fail:0 Unfinished:3
+2026.12.25-18:06:31.177[32m info [39m [caliper] [default-observer] 	[read-100tps Round 9 Transaction Info] - Submitted: 1000 Succ: 1000 Fail:0 Unfinished:0
+2026.12.25-18:06:31.741[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:31.741[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:31.741[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:31.742[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#9
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:31.742[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:31.743[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#9
+2026.12.25-18:06:31.743[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:31.743[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#9
+2026.12.25-18:06:31.744[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:31.744[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:31.744[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:31.745[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:31.745[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#9
+2026.12.25-18:06:36.748[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:06:36.748[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:06:36.751[32m info [39m [caliper] [report-builder] 	
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name        | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|-------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-100tps | 1000 | 0    | 100.4           | 0.55            | 0.01            | 0.02            | 100.2            |
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:06:36.751[32m info [39m [caliper] [round-orchestrator] 	Finished round 10 (read-100tps) in 10.072 seconds
+2026.12.25-18:06:36.751[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:06:36.751[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:06:41.757[32m info [39m [caliper] [round-orchestrator] 	Started round 11 (read-150tps)
+2026.12.25-18:06:41.758[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#10
+2026.12.25-18:06:41.759[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#10
+2026.12.25-18:06:41.759[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#10
+2026.12.25-18:06:41.761[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#10
+2026.12.25-18:06:41.767[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.768[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.768[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.769[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.774[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.774[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 10 is starting...
+2026.12.25-18:06:41.775[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.775[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.775[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 10 is starting...
+2026.12.25-18:06:41.775[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 10 is starting...
+2026.12.25-18:06:41.775[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:41.775[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:41.776[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:41.776[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:41.776[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 10 is completed
+2026.12.25-18:06:41.776[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#10
+2026.12.25-18:06:41.776[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.776[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 10 is starting...
+2026.12.25-18:06:41.777[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:41.777[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:41.777[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:41.777[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:41.777[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:41.778[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:41.778[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:41.778[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:41.778[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 10 is completed
+2026.12.25-18:06:41.778[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 10 is completed
+2026.12.25-18:06:41.778[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#10
+2026.12.25-18:06:41.778[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#10
+2026.12.25-18:06:41.779[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:41.779[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:41.779[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:41.780[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:41.780[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 10 is completed
+2026.12.25-18:06:41.780[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#10
+2026.12.25-18:06:41.782[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:06:41.782[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:06:41.783[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#10
+2026.12.25-18:06:41.783[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#10
+2026.12.25-18:06:41.784[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#10
+2026.12.25-18:06:41.786[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#10
+2026.12.25-18:06:41.790[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.791[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.796[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.798[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.798[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:06:41.798[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:06:41.807[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.808[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:06:41.810[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.811[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:06:41.812[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:06:41.812[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:06:46.784[32m info [39m [caliper] [default-observer] 	[read-150tps Round 10 Transaction Info] - Submitted: 602 Succ: 600 Fail:0 Unfinished:2
+2026.12.25-18:06:50.982[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:50.982[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:50.982[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:50.983[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:50.983[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#10
+2026.12.25-18:06:51.025[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:51.025[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:51.025[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:51.025[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:51.026[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#10
+2026.12.25-18:06:51.035[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:51.035[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:51.035[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:51.035[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:51.035[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#10
+2026.12.25-18:06:51.113[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:06:51.113[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:06:51.113[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:06:51.114[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:06:51.114[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#10
+2026.12.25-18:06:56.120[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:06:56.120[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:06:56.122[32m info [39m [caliper] [report-builder] 	
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name        | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|-------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-150tps | 1200 | 0    | 146.2           | 0.19            | 0.01            | 0.03            | 146.0            |
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:06:56.122[32m info [39m [caliper] [round-orchestrator] 	Finished round 11 (read-150tps) in 8.315 seconds
+2026.12.25-18:06:56.122[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:06:56.123[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:07:01.127[32m info [39m [caliper] [round-orchestrator] 	Started round 12 (read-250tps)
+2026.12.25-18:07:01.128[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#11
+2026.12.25-18:07:01.128[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#11
+2026.12.25-18:07:01.130[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#11
+2026.12.25-18:07:01.131[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#11
+2026.12.25-18:07:01.136[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.137[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.143[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.143[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.143[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 11 is starting...
+2026.12.25-18:07:01.143[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 11 is starting...
+2026.12.25-18:07:01.144[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.145[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:01.145[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:01.145[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.145[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:01.145[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:01.146[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 11 is completed
+2026.12.25-18:07:01.146[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:01.146[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:01.146[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:01.147[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:01.147[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 11 is completed
+2026.12.25-18:07:01.147[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#11
+2026.12.25-18:07:01.146[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#11
+2026.12.25-18:07:01.151[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.151[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 11 is starting...
+2026.12.25-18:07:01.153[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:01.153[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:01.153[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:01.153[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:01.154[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 11 is completed
+2026.12.25-18:07:01.154[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#11
+2026.12.25-18:07:01.155[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.156[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 11 is starting...
+2026.12.25-18:07:01.157[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:01.157[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:01.158[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:01.158[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:01.158[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 11 is completed
+2026.12.25-18:07:01.158[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#11
+2026.12.25-18:07:01.159[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:07:01.159[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:07:01.160[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#11
+2026.12.25-18:07:01.161[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#11
+2026.12.25-18:07:01.162[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#11
+2026.12.25-18:07:01.164[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#11
+2026.12.25-18:07:01.169[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.173[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.178[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.178[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:07:01.180[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.181[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:07:01.185[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.188[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:01.201[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.200[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:01.202[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:07:01.202[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:07:06.161[32m info [39m [caliper] [default-observer] 	[read-250tps Round 11 Transaction Info] - Submitted: 747 Succ: 738 Fail:0 Unfinished:9
+2026.12.25-18:07:09.342[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:09.342[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:09.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:09.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:09.343[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#11
+2026.12.25-18:07:09.367[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:09.367[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:09.368[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:09.368[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:09.368[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#11
+2026.12.25-18:07:09.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:09.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:09.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:09.556[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:09.556[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#11
+2026.12.25-18:07:09.640[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:09.640[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:09.640[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:09.640[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:09.640[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#11
+2026.12.25-18:07:14.645[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:07:14.645[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:07:14.646[32m info [39m [caliper] [report-builder] 	
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name        | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|-------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-250tps | 1500 | 0    | 204.1           | 0.22            | 0.01            | 0.04            | 203.8            |
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:07:14.647[32m info [39m [caliper] [round-orchestrator] 	Finished round 12 (read-250tps) in 7.46 seconds
+2026.12.25-18:07:14.647[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:07:14.647[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.25-18:07:19.652[32m info [39m [caliper] [round-orchestrator] 	Started round 13 (read-300tps)
+2026.12.25-18:07:19.653[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#12
+2026.12.25-18:07:19.654[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#12
+2026.12.25-18:07:19.655[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#12
+2026.12.25-18:07:19.656[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#12
+2026.12.25-18:07:19.663[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.663[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.667[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.669[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.669[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.669[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 12 is starting...
+2026.12.25-18:07:19.672[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.673[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 12 is starting...
+2026.12.25-18:07:19.673[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:19.673[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:19.673[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:19.673[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:19.674[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 12 is completed
+2026.12.25-18:07:19.674[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#12
+2026.12.25-18:07:19.675[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.675[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 12 is starting...
+2026.12.25-18:07:19.676[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:19.677[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.678[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 12 is starting...
+2026.12.25-18:07:19.678[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:19.678[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:19.679[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:19.679[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 12 is completed
+2026.12.25-18:07:19.679[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#12
+2026.12.25-18:07:19.679[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:19.679[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:19.679[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:19.680[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:19.680[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 12 is completed
+2026.12.25-18:07:19.680[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#12
+2026.12.25-18:07:19.680[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:19.681[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:19.681[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:19.681[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:19.681[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 12 is completed
+2026.12.25-18:07:19.681[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#12
+2026.12.25-18:07:19.682[32m info [39m [caliper] [worker-orchestrator] 	4 workers prepared, progressing to test phase.
+2026.12.25-18:07:19.682[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.25-18:07:19.683[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#12
+2026.12.25-18:07:19.683[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#12
+2026.12.25-18:07:19.684[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#12
+2026.12.25-18:07:19.686[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#12
+2026.12.25-18:07:19.691[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.696[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.697[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.698[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.25-18:07:19.698[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.701[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.701[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user Admin
+2026.12.25-18:07:19.702[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.25-18:07:19.704[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.705[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.25-18:07:19.707[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user _Org2MSP_Admin
+2026.12.25-18:07:19.708[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.25-18:07:24.687[32m info [39m [caliper] [default-observer] 	[read-300tps Round 12 Transaction Info] - Submitted: 918 Succ: 901 Fail:0 Unfinished:17
+2026.12.25-18:07:26.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:26.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:26.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:26.821[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:26.821[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#12
+2026.12.25-18:07:27.066[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:27.066[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:27.066[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:27.066[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:27.067[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#12
+2026.12.25-18:07:27.170[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:27.171[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:27.171[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:27.171[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:27.171[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#12
+2026.12.25-18:07:27.176[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user Admin
+2026.12.25-18:07:27.176[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user _Org2MSP_Admin
+2026.12.25-18:07:27.176[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org1.example.com
+2026.12.25-18:07:27.177[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer peer0.org2.example.com
+2026.12.25-18:07:27.177[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#12
+2026.12.25-18:07:32.180[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.25-18:07:32.180[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.25-18:07:32.181[32m info [39m [caliper] [report-builder] 	
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name        | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|-------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-300tps | 1500 | 0    | 235.5           | 0.11            | 0.01            | 0.04            | 235.1            |
++-------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:07:32.181[32m info [39m [caliper] [round-orchestrator] 	Finished round 13 (read-300tps) in 6.477 seconds
+2026.12.25-18:07:32.182[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:07:32.182[32m info [39m [caliper] [report-builder] 	### All test results ###
+2026.12.25-18:07:32.185[32m info [39m [caliper] [report-builder] 	
++----------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name           | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| setup          | 4    | 0    | 285.7           | 0.13            | 0.05            | 0.10            | 28.8             |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| warmup         | 20   | 0    | 2.5             | 3.24            | 1.17            | 2.39            | 1.8              |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-2tps  | 120  | 0    | 2.1             | 3.24            | 1.06            | 2.18            | 2.0              |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-3tps  | 120  | 0    | 3.1             | 4.08            | 1.41            | 2.77            | 2.9              |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-4tps  | 120  | 0    | 4.1             | 3.42            | 0.99            | 2.23            | 3.8              |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-5tps  | 120  | 0    | 5.2             | 3.08            | 1.04            | 1.96            | 4.9              |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-7tps  | 120  | 0    | 7.2             | 2.67            | 1.06            | 1.77            | 6.8              |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| transfer-10tps | 120  | 0    | 10.3            | 4.11            | 1.11            | 2.74            | 8.0              |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-50tps     | 600  | 0    | 50.3            | 0.06            | 0.01            | 0.02            | 50.3             |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-100tps    | 1000 | 0    | 100.4           | 0.55            | 0.01            | 0.02            | 100.2            |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-150tps    | 1200 | 0    | 146.2           | 0.19            | 0.01            | 0.03            | 146.0            |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-250tps    | 1500 | 0    | 204.1           | 0.22            | 0.01            | 0.04            | 203.8            |
+|----------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| read-300tps    | 1500 | 0    | 235.5           | 0.11            | 0.01            | 0.04            | 235.1            |
++----------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.25-18:07:32.206[32m info [39m [caliper] [report-builder] 	Generated report with path /home/mohamed-sharawi/hawal-caliper/report.html
+2026.12.25-18:07:32.206[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.25-18:07:32.206[32m info [39m [caliper] [worker-orchestrator] 	Sending exit message to connected workers
+2026.12.25-18:07:32.207[32m info [39m [caliper] [round-orchestrator] 	Benchmark finished in 401.711 seconds. Total rounds: 13. Successful rounds: 13. Failed rounds: 0.
+2026.12.25-18:07:32.207[32m info [39m [caliper] [caliper-engine] 	Skipping end command due to benchmark flow conditioning
+2026.12.25-18:07:32.207[32m info [39m [caliper] [cli-launch-manager] 	Benchmark successfully finished!
+2026.12.25-18:07:32.207[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is exiting
+2026.12.25-18:07:32.207[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is exiting
+2026.12.25-18:07:32.207[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is exiting
+2026.12.25-18:07:32.209[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is exiting

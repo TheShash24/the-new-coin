@@ -1,0 +1,20 @@
+--- /home/mohamed-sharawi/fabric-samples/test-network/compose/docker/peercfg/core.yaml.bak-before-caliper	2026-12-25 15:31:50.823306670 +0200
++++ /home/mohamed-sharawi/fabric-samples/test-network/compose/docker/peercfg/core.yaml	2026-12-25 15:32:38.645176143 +0200
+@@ -563,7 +563,16 @@
+ 
+     golang:
+         # golang will never need more than baseos
+-        runtime: $(DOCKER_NS)/fabric-baseos:$(TWO_DIGIT_VERSION)
++        # CALIPER BENCHMARK OVERRIDE (2026-12-25): was
++        #   runtime: $(DOCKER_NS)/fabric-baseos:$(TWO_DIGIT_VERSION)
++        # which resolves to docker.io/hyperledger/fabric-baseos:2.5. The final
++        # stage of the chaincode image build force-pulls this base image even
++        # though it is present locally and `pull: false` is set above, and
++        # Docker Hub is geo-blocked from this location (CloudFront 403), so the
++        # build fails and no chaincode image is ever produced -- while
++        # InstallChaincode still reports success. ghcr.io is reachable.
++        # Restore from core.yaml.bak-before-caliper to revert.
++        runtime: ghcr.io/hyperledger/fabric-baseos:2.5.15
+ 
+         # whether or not golang chaincode should be linked dynamically
+         dynamicLink: false

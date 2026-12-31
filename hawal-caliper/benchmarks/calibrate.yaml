@@ -1,0 +1,43 @@
+---
+# Calibration: provision the full wallet set, then measure actual write
+# capacity so the final ladder can be built around the real saturation point
+# rather than guessed rates.
+#
+# fixed-load holds a constant backlog of in-flight transactions instead of a
+# constant send rate, so it self-tunes to whatever the system can absorb. The
+# reported throughput is therefore a capacity estimate, not a target.
+test:
+  name: hawal-digital-calibrate
+  description: Provision wallets and measure write capacity
+  workers:
+    number: 4
+  rounds:
+    - label: setup
+      description: Register wallets and mint starting balances
+      txNumber: 4
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1
+      workload:
+        module: workload/setup.js
+
+    - label: calibrate-write
+      description: Transfer under constant backlog -- measures write capacity
+      txNumber: 200
+      rateControl:
+        type: fixed-load
+        opts:
+          transactionLoad: 16
+      workload:
+        module: workload/transfer.js
+
+    - label: calibrate-read
+      description: GetBalance under constant backlog -- measures read capacity
+      txNumber: 400
+      rateControl:
+        type: fixed-load
+        opts:
+          transactionLoad: 16
+      workload:
+        module: workload/read.js

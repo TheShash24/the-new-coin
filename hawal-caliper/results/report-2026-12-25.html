@@ -1,0 +1,603 @@
+<!doctype html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+<script>
+    function plotChart(divId, chartData) {
+        // Convert from stringified html, to valid JSON
+        const chartDetails = JSON.parse(chartData.replace(/&quot;/g,'"'));
+        new Chart(document.getElementById(divId), {
+            type: chartDetails.type,
+            data: {
+                labels: chartDetails.labels,
+                datasets: chartDetails.datasets
+            },
+            options: {
+                legend: { display: chartDetails.legend },
+                title: {
+                    display: true,
+                    text: chartDetails.title
+                }
+            }
+        });
+    }
+</script>
+<html>
+<head>
+    <title>Hyperledger Caliper Report</title>
+    <meta charset="UTF-8"/>
+    <style type="text/css">
+        .left-column {
+            position: fixed;
+            width:20%;
+        }
+        .left-column ul {
+            display: block;
+            padding: 0;
+            list-style: none;
+            border-bottom: 1px solid #d9d9d9;
+            font-size: 14px;
+        }
+        .left-column h2{
+            font-size: 24px;
+            font-weight: 400;
+            margin-block-end: 0.5em;
+        }
+        .left-column h3{
+            font-size: 18px;
+            font-weight: 400;
+            margin-block-end: 0.5em;
+        }
+        .left-column li{
+            margin-left: 10px;
+            margin-bottom: 5px;
+            color: #5e6b73;
+        }
+        .right-column {
+            margin-left: 22%;
+            width:60%;
+        }
+        .right-column table {
+            font-size:11px;
+            color:#333333;
+            border-width: 1px;
+            border-color: #666666;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+        }
+        .right-column h2{
+            font-weight: 400;
+        }
+        .right-column h3{
+            font-weight: 400;
+        }
+        .right-column h4 {
+            font-weight: 400;
+            margin-block-end: 0;
+        }
+        .right-column th {
+            border-width: 1px;
+            font-size: small;
+            padding: 8px;
+            border-style: solid;
+            border-color: #666666;
+            background-color: #f2f2f2;
+        }
+        .right-column td {
+            border-width: 1px;
+            font-size: small;
+            padding: 8px;
+            border-style: solid;
+            border-color: #666666;
+            background-color: #ffffff;
+            font-weight: 400;
+        }
+        .tag {
+            margin-bottom: 10px;
+            padding: 5px 10px;
+        }
+        pre {
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            background-color: #f2f2f2;
+            -webkit-border-radius: 5px;
+            -moz-border-radius: 5px;
+            -khtml-border-radius: 5px;
+            overflow:auto;
+            max-height:300px;
+            font-size:12px;
+        }
+        .charting {
+            display:flex;
+            flex-direction:row;
+            flex-wrap: wrap;
+            page-break-inside: auto;
+        }
+        .chart {
+            display:flex;
+            flex:1;
+            max-width: 50%;
+        }
+    </style>
+</head>
+<body style="font-family: IBM Plex Sans; font-weight: 200;">
+    <main>
+        <div class="left-column">
+            <img src="https://hyperledger.github.io/caliper/assets/img/hyperledger_caliper_logo_color.png" style="width:95%;" alt="">
+            <ul>
+                <h3>&nbspBasic information</h3>
+                <li>DLT: &nbsp<span style="font-weight: 500;">fabric</span></li>
+                <li>Name: &nbsp<span style="font-weight: 500;">hawal-digital</span></li>
+                <li>Description: &nbsp<span style="font-weight: 500;">Write (Transfer) and read (GetBalance) throughput and latency for the diaspora chaincode on the 3-org fabric test-network, measured at the peer via the Fabric Gateway, with rates calibrated to measured host capacity.
+</span></li>
+                <li>Benchmark Rounds: &nbsp<span style="font-weight: 500;">13</span></li>
+                <li><a href="#benchmarkInfo">Details</a></li>
+            </ul>
+            <ul>
+                <h3>&nbspBenchmark results</h3>
+                <li><a href="#benchmarksummary">Summary</a></li>
+                    <li><a href="#setup">setup</a></li>
+                    <li><a href="#warmup">warmup</a></li>
+                    <li><a href="#transfer-2tps">transfer-2tps</a></li>
+                    <li><a href="#transfer-3tps">transfer-3tps</a></li>
+                    <li><a href="#transfer-4tps">transfer-4tps</a></li>
+                    <li><a href="#transfer-5tps">transfer-5tps</a></li>
+                    <li><a href="#transfer-7tps">transfer-7tps</a></li>
+                    <li><a href="#transfer-10tps">transfer-10tps</a></li>
+                    <li><a href="#read-50tps">read-50tps</a></li>
+                    <li><a href="#read-100tps">read-100tps</a></li>
+                    <li><a href="#read-150tps">read-150tps</a></li>
+                    <li><a href="#read-250tps">read-250tps</a></li>
+                    <li><a href="#read-300tps">read-300tps</a></li>
+            </ul>
+            <ul>
+                <h3>&nbspSystem under test</h3>
+                <li><a href="#sutdetails">Details</a></li>
+            </ul>
+        </div>
+
+        <div class="right-column">
+            <h1 style="padding-top: 3em; font-weight: 500;">Caliper report</h1>
+            <div style="border-bottom: 1px solid #d9d9d9; margin-bottom: 10px;" id="benchmarksummary">
+                <table style="min-width: 100%;">
+                    <h3>Summary of performance metrics</h3>
+                    <tr>
+                         <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                    </tr>
+
+                    <tr>
+                         <td>setup</td> <td>4</td> <td>0</td> <td>285.7</td> <td>0.13</td> <td>0.05</td> <td>0.10</td> <td>28.8</td>
+                    </tr>
+                    <tr>
+                         <td>warmup</td> <td>20</td> <td>0</td> <td>2.5</td> <td>3.24</td> <td>1.17</td> <td>2.39</td> <td>1.8</td>
+                    </tr>
+                    <tr>
+                         <td>transfer-2tps</td> <td>120</td> <td>0</td> <td>2.1</td> <td>3.24</td> <td>1.06</td> <td>2.18</td> <td>2.0</td>
+                    </tr>
+                    <tr>
+                         <td>transfer-3tps</td> <td>120</td> <td>0</td> <td>3.1</td> <td>4.08</td> <td>1.41</td> <td>2.77</td> <td>2.9</td>
+                    </tr>
+                    <tr>
+                         <td>transfer-4tps</td> <td>120</td> <td>0</td> <td>4.1</td> <td>3.42</td> <td>0.99</td> <td>2.23</td> <td>3.8</td>
+                    </tr>
+                    <tr>
+                         <td>transfer-5tps</td> <td>120</td> <td>0</td> <td>5.2</td> <td>3.08</td> <td>1.04</td> <td>1.96</td> <td>4.9</td>
+                    </tr>
+                    <tr>
+                         <td>transfer-7tps</td> <td>120</td> <td>0</td> <td>7.2</td> <td>2.67</td> <td>1.06</td> <td>1.77</td> <td>6.8</td>
+                    </tr>
+                    <tr>
+                         <td>transfer-10tps</td> <td>120</td> <td>0</td> <td>10.3</td> <td>4.11</td> <td>1.11</td> <td>2.74</td> <td>8.0</td>
+                    </tr>
+                    <tr>
+                         <td>read-50tps</td> <td>600</td> <td>0</td> <td>50.3</td> <td>0.06</td> <td>0.01</td> <td>0.02</td> <td>50.3</td>
+                    </tr>
+                    <tr>
+                         <td>read-100tps</td> <td>1000</td> <td>0</td> <td>100.4</td> <td>0.55</td> <td>0.01</td> <td>0.02</td> <td>100.2</td>
+                    </tr>
+                    <tr>
+                         <td>read-150tps</td> <td>1200</td> <td>0</td> <td>146.2</td> <td>0.19</td> <td>0.01</td> <td>0.03</td> <td>146.0</td>
+                    </tr>
+                    <tr>
+                         <td>read-250tps</td> <td>1500</td> <td>0</td> <td>204.1</td> <td>0.22</td> <td>0.01</td> <td>0.04</td> <td>203.8</td>
+                    </tr>
+                    <tr>
+                         <td>read-300tps</td> <td>1500</td> <td>0</td> <td>235.5</td> <td>0.11</td> <td>0.01</td> <td>0.04</td> <td>235.1</td>
+                    </tr>
+                </table>
+            </div>
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="setup">
+                <h2>Benchmark round: setup</h2>
+                <p>Register wallets and mint starting balances</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 1
+</pre>
+                        <h3>Performance metrics for setup</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>setup</td> <td>4</td> <td>0</td> <td>285.7</td> <td>0.13</td> <td>0.05</td> <td>0.10</td> <td>28.8</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for setup</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="warmup">
+                <h2>Benchmark round: warmup</h2>
+                <p>Warm-up, not a measured result</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 2
+</pre>
+                        <h3>Performance metrics for warmup</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>warmup</td> <td>20</td> <td>0</td> <td>2.5</td> <td>3.24</td> <td>1.17</td> <td>2.39</td> <td>1.8</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for warmup</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="transfer-2tps">
+                <h2>Benchmark round: transfer-2tps</h2>
+                <p>Transfer, 2 TPS (~54% of capacity)</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 2
+</pre>
+                        <h3>Performance metrics for transfer-2tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>transfer-2tps</td> <td>120</td> <td>0</td> <td>2.1</td> <td>3.24</td> <td>1.06</td> <td>2.18</td> <td>2.0</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for transfer-2tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="transfer-3tps">
+                <h2>Benchmark round: transfer-3tps</h2>
+                <p>Transfer, 3 TPS (~81% of capacity)</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 3
+</pre>
+                        <h3>Performance metrics for transfer-3tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>transfer-3tps</td> <td>120</td> <td>0</td> <td>3.1</td> <td>4.08</td> <td>1.41</td> <td>2.77</td> <td>2.9</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for transfer-3tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="transfer-4tps">
+                <h2>Benchmark round: transfer-4tps</h2>
+                <p>Transfer, 4 TPS (~108% of capacity)</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 4
+</pre>
+                        <h3>Performance metrics for transfer-4tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>transfer-4tps</td> <td>120</td> <td>0</td> <td>4.1</td> <td>3.42</td> <td>0.99</td> <td>2.23</td> <td>3.8</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for transfer-4tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="transfer-5tps">
+                <h2>Benchmark round: transfer-5tps</h2>
+                <p>Transfer, 5 TPS (~135% of capacity)</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 5
+</pre>
+                        <h3>Performance metrics for transfer-5tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>transfer-5tps</td> <td>120</td> <td>0</td> <td>5.2</td> <td>3.08</td> <td>1.04</td> <td>1.96</td> <td>4.9</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for transfer-5tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="transfer-7tps">
+                <h2>Benchmark round: transfer-7tps</h2>
+                <p>Transfer, 7 TPS (~189% of capacity)</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 7
+</pre>
+                        <h3>Performance metrics for transfer-7tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>transfer-7tps</td> <td>120</td> <td>0</td> <td>7.2</td> <td>2.67</td> <td>1.06</td> <td>1.77</td> <td>6.8</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for transfer-7tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="transfer-10tps">
+                <h2>Benchmark round: transfer-10tps</h2>
+                <p>Transfer, 10 TPS (~270% of capacity; original plan&#39;s lowest rung)</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 10
+</pre>
+                        <h3>Performance metrics for transfer-10tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>transfer-10tps</td> <td>120</td> <td>0</td> <td>10.3</td> <td>4.11</td> <td>1.11</td> <td>2.74</td> <td>8.0</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for transfer-10tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="read-50tps">
+                <h2>Benchmark round: read-50tps</h2>
+                <p>GetBalance, 50 TPS</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 50
+</pre>
+                        <h3>Performance metrics for read-50tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>read-50tps</td> <td>600</td> <td>0</td> <td>50.3</td> <td>0.06</td> <td>0.01</td> <td>0.02</td> <td>50.3</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for read-50tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="read-100tps">
+                <h2>Benchmark round: read-100tps</h2>
+                <p>GetBalance, 100 TPS</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 100
+</pre>
+                        <h3>Performance metrics for read-100tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>read-100tps</td> <td>1000</td> <td>0</td> <td>100.4</td> <td>0.55</td> <td>0.01</td> <td>0.02</td> <td>100.2</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for read-100tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="read-150tps">
+                <h2>Benchmark round: read-150tps</h2>
+                <p>GetBalance, 150 TPS</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 150
+</pre>
+                        <h3>Performance metrics for read-150tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>read-150tps</td> <td>1200</td> <td>0</td> <td>146.2</td> <td>0.19</td> <td>0.01</td> <td>0.03</td> <td>146.0</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for read-150tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="read-250tps">
+                <h2>Benchmark round: read-250tps</h2>
+                <p>GetBalance, 250 TPS</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 250
+</pre>
+                        <h3>Performance metrics for read-250tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>read-250tps</td> <td>1500</td> <td>0</td> <td>204.1</td> <td>0.22</td> <td>0.01</td> <td>0.04</td> <td>203.8</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for read-250tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;" id="read-300tps">
+                <h2>Benchmark round: read-300tps</h2>
+                <p>GetBalance, 300 TPS (original plan&#39;s top rung)</p>
+                <pre style="overflow: visible;white-space: pre-wrap;max-height:100%;">rateControl:
+  type: fixed-rate
+  opts:
+    tps: 300
+</pre>
+                        <h3>Performance metrics for read-300tps</h3>
+                            <table style="min-width: 100%;">
+                                <tr>
+                                     <th>Name</th> <th>Succ</th> <th>Fail</th> <th>Send Rate (TPS)</th> <th>Max Latency (s)</th> <th>Min Latency (s)</th> <th>Avg Latency (s)</th> <th>Throughput (TPS)</th>
+                                </tr>
+                                <tr>
+                                     <td>read-300tps</td> <td>1500</td> <td>0</td> <td>235.5</td> <td>0.11</td> <td>0.01</td> <td>0.04</td> <td>235.1</td>
+                                </tr>
+                            </table>
+                        <h3>Resource utilization for read-300tps</h3>
+            </div>
+
+            <div style="border-bottom: 1px solid #d9d9d9; padding-bottom: 10px;">
+                <h2>Test Environment</h2>
+                <h3>benchmark config</h3>
+                <pre id="benchmarkInfo" style="overflow: visible;white-space: pre-wrap;max-height:100%;">name: hawal-digital
+description: &gt;
+  Write (Transfer) and read (GetBalance) throughput and latency for the diaspora
+  chaincode on the 3-org fabric test-network, measured at the peer via the
+  Fabric Gateway, with rates calibrated to measured host capacity.
+workers:
+  number: 4
+rounds:
+  - label: setup
+    description: Register wallets and mint starting balances
+    txNumber: 4
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 1
+    workload:
+      module: workload&#x2F;setup.js
+  - label: warmup
+    description: &#39;Warm-up, not a measured result&#39;
+    txNumber: 20
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 2
+    workload:
+      module: workload&#x2F;transfer.js
+  - label: transfer-2tps
+    description: &#39;Transfer, 2 TPS (~54% of capacity)&#39;
+    txNumber: 120
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 2
+    workload:
+      module: workload&#x2F;transfer.js
+  - label: transfer-3tps
+    description: &#39;Transfer, 3 TPS (~81% of capacity)&#39;
+    txNumber: 120
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 3
+    workload:
+      module: workload&#x2F;transfer.js
+  - label: transfer-4tps
+    description: &#39;Transfer, 4 TPS (~108% of capacity)&#39;
+    txNumber: 120
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 4
+    workload:
+      module: workload&#x2F;transfer.js
+  - label: transfer-5tps
+    description: &#39;Transfer, 5 TPS (~135% of capacity)&#39;
+    txNumber: 120
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 5
+    workload:
+      module: workload&#x2F;transfer.js
+  - label: transfer-7tps
+    description: &#39;Transfer, 7 TPS (~189% of capacity)&#39;
+    txNumber: 120
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 7
+    workload:
+      module: workload&#x2F;transfer.js
+  - label: transfer-10tps
+    description: &#39;Transfer, 10 TPS (~270% of capacity; original plan&#39;&#39;s lowest rung)&#39;
+    txNumber: 120
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 10
+    workload:
+      module: workload&#x2F;transfer.js
+  - label: read-50tps
+    description: &#39;GetBalance, 50 TPS&#39;
+    txNumber: 600
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 50
+    workload:
+      module: workload&#x2F;read.js
+  - label: read-100tps
+    description: &#39;GetBalance, 100 TPS&#39;
+    txNumber: 1000
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 100
+    workload:
+      module: workload&#x2F;read.js
+  - label: read-150tps
+    description: &#39;GetBalance, 150 TPS&#39;
+    txNumber: 1200
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 150
+    workload:
+      module: workload&#x2F;read.js
+  - label: read-250tps
+    description: &#39;GetBalance, 250 TPS&#39;
+    txNumber: 1500
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 250
+    workload:
+      module: workload&#x2F;read.js
+  - label: read-300tps
+    description: &#39;GetBalance, 300 TPS (original plan&#39;&#39;s top rung)&#39;
+    txNumber: 1500
+    rateControl:
+      type: fixed-rate
+      opts:
+        tps: 300
+    workload:
+      module: workload&#x2F;read.js
+</pre>
+                <h3>SUT</h3>
+                <pre id="sutdetails">not provided</pre>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
